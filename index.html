@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Ccircle cx=%2250%22 cy=%2250%22 r=%2248%22 fill=%22%23000%22 stroke=%22%23D4B364%22 stroke-width=%224%22/%3E%3Ctext x=%2250%22 y=%2268%22 font-size=%2252%22 text-anchor=%22middle%22%3E%F0%9F%94%8C%3C/text%3E%3C/svg%3E">
+<title>PLUG University by Vinny The Plug</title>
+<link rel="canonical" href="https://vinnytheplug.com/">
+<meta name="description" content="Learn to book exotic cars, jets, villas, yachts and nightlife for high end clients, and earn commission as a broker. PLUG University by Vinny Calvanese.">
+<meta property="og:title" content="PLUG University: luxury concierge and broker blueprint">
+<meta property="og:description" content="Book the jet, the car, the villa and the yacht. Learn the system from someone with about 10 years and hundreds of deals in luxury.">
+<meta property="og:image" content="https://vinnytheplug.com/img/porsche-jet.jpg">
+<meta property="og:url" content="https://vinnytheplug.com/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#000000">
+<!--
+  META PIXEL: paste your Pixel base code here (Events Manager > Data sources > your Pixel > Install code manually).
+  The page already fires ViewContent on load and InitiateCheckout when someone taps a Skool button.
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700;9..40,800&family=Nunito+Sans:opsz,wght@6..12,700;6..12,800;6..12,900&display=swap" rel="stylesheet">
+<style>
+/* 3% Lux brand gold, taken from 3percentlux.com */
+:root{color-scheme:dark;--bg:#000;--ink:#fff;--mute:rgba(255,255,255,.62);--g1:#F0CB71;--g2:#BD8A0E;--gtext:#422F00;
+  --gold:linear-gradient(90deg,#AE8625 0%,#F0CB71 100%);--gold2:linear-gradient(90deg,#F0CB71 0%,#BD8A0E 100%);--metal:linear-gradient(to right,#957320 0%,#D4B364 50%,#AF9453 100%);
+  --line:rgba(240,203,113,.22)}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:70px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "DM Sans",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+h1,h2,h3{font-family:"Nunito Sans","DM Sans",sans-serif;font-weight:800;letter-spacing:-1.5px;line-height:1.02;margin:0 0 .35em}
+h1{font-size:min(clamp(46px,10vw,104px),10svh);letter-spacing:-2.5px}
+h2{font-size:clamp(36px,6vw,68px)}
+h3{font-size:24px;letter-spacing:-.5px}
+p{margin:0 0 1em}
+.gt{background:var(--metal);-webkit-background-clip:text;background-clip:text;color:transparent}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(6vw,20px)}
+.lede{font-size:clamp(17px,1.6vw,20px);color:var(--mute);max-width:620px}
+.small{font-size:13px;color:var(--mute)}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;color:var(--g1);font-weight:500;font-size:15px;margin-bottom:16px}
+.eyebrow::before{content:"";width:28px;height:1px;background:var(--g1)}
+
+/* buttons match the 3% Lux site */
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;border-radius:999px;font:800 15px "DM Sans",sans-serif;text-transform:uppercase;text-decoration:none;color:var(--gtext);background:var(--gold);box-shadow:0 10px 40px rgba(240,203,113,.25);transition:transform .25s,box-shadow .25s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 14px 50px rgba(240,203,113,.4)}
+.btn.ghost{background:rgba(255,255,255,.06);color:#fff;box-shadow:none;border:1px solid rgba(255,255,255,.22);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--g1);outline-offset:3px}
+
+header{position:fixed;z-index:20;inset:0 0 auto;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px max(6vw,20px);padding-top:max(14px,env(safe-area-inset-top));transition:background .3s}
+header.solid{background:rgba(0,0,0,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.logo{display:flex;align-items:center;gap:11px;text-decoration:none;line-height:1}
+.logo .plug{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 50% 35%,#1d1608,#000 70%);box-shadow:inset 0 0 0 1.5px #D4B364,0 0 18px rgba(240,203,113,.25);font-size:21px;line-height:1;font-family:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif;transform:rotate(-20deg)}
+.logo .wm{display:flex;flex-direction:column;gap:3px}
+.logo .wm b{display:flex;align-items:baseline;font:900 24px/1 "Nunito Sans",sans-serif;letter-spacing:.05em}
+.logo .wm b .g{background:var(--metal);-webkit-background-clip:text;background-clip:text;color:transparent}
+.logo .wm b .u{font-family:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif;display:inline-block;font-size:.8em;line-height:1;transform:translateY(-.2em) rotate(45deg);margin:0 .22em 0 .12em;filter:sepia(1) saturate(1.5) hue-rotate(-4deg) brightness(1.2)}
+.logo .wm i{margin-top:5px;font:700 9.5px/1 "DM Sans",sans-serif;font-style:normal;letter-spacing:.42em;color:#fff;opacity:.85}
+header .btn{min-height:44px;padding:0 18px;font-size:13px}
+
+/* HERO: pinned; the photo pushes in and drifts as you scroll */
+#hero{height:240svh;position:relative}
+.pin{position:sticky;top:0;height:100svh;overflow:hidden}
+.pin .ph{position:absolute;inset:-6%;background:#000 center 28%/cover no-repeat;will-change:transform}
+.pin .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.55) 0%,rgba(0,0,0,0) 30%,rgba(0,0,0,.35) 55%,#000 96%)}
+.pin .dark{position:absolute;inset:0;background:#000;opacity:0}
+.sweep{position:absolute;inset:0;background:linear-gradient(105deg,transparent 40%,rgba(240,203,113,.16) 50%,transparent 60%);transform:translateX(-100%)}
+.hcopy{position:absolute;left:0;right:0;bottom:0;padding:0 max(6vw,20px) max(42px,calc(env(safe-area-inset-bottom) + 30px));max-width:1240px;margin:0 auto}
+.hcopy h1 span{display:block}
+.hcopy .lede{color:rgba(255,255,255,.82)}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0 14px}
+.scrollcue{position:absolute;right:max(6vw,20px);bottom:42px;display:none;align-items:center;gap:10px;color:var(--mute);font-size:13px;writing-mode:vertical-rl}
+.scrollcue::after{content:"";width:1px;height:70px;background:linear-gradient(var(--g1),transparent)}
+@media(min-width:900px){#hero .ph{inset:-4% -4% -4% 34%;background-position:50% 28%;-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 32%);mask-image:linear-gradient(90deg,transparent 0%,#000 32%)}#hero .pin::before{content:"";position:absolute;inset:0 auto 0 0;width:40%;background:#000}.scrollcue{display:flex}.hcopy{padding-bottom:70px}#hero .shade{background:linear-gradient(90deg,rgba(0,0,0,.85) 0%,rgba(0,0,0,.35) 55%,rgba(0,0,0,.1) 100%),linear-gradient(180deg,rgba(0,0,0,.5) 0%,transparent 25%,transparent 70%,#000 100%)}#hero .ph{background-position:60% 35%}}
+@media(max-width:899px){
+  #hero .ph{inset:-4% -4% 44% -4%;background-position:50% 30%}
+  #hero .shade{background:linear-gradient(180deg,rgba(0,0,0,.45) 0%,rgba(0,0,0,0) 18%,rgba(0,0,0,0) 34%,rgba(0,0,0,.85) 50%,#000 58%)}
+  #hero .hcopy h1{font-size:min(11vw,48px)}
+  #hero .eyebrow{font-size:14px}
+  #hero .ctas{flex-wrap:nowrap;gap:8px}
+  #hero .ctas .btn{padding:0 14px;font-size:13px;flex:1;white-space:nowrap}
+  #hero .lede{font-size:16px}
+}
+@media(max-height:700px){.hcopy .lede{display:none}}
+
+.marq{border-block:1px solid var(--line);overflow:hidden;padding:22px 0;background:#000;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.marq div{display:flex;width:max-content;white-space:nowrap;animation:marq 40s linear infinite}
+.marq span{display:inline-flex;align-items:center;font:700 clamp(15px,1.8vw,20px)/1 "Nunito Sans",sans-serif;letter-spacing:.28em;text-transform:uppercase;color:var(--g1)}
+.marq span::after{content:"";width:6px;height:6px;margin:0 clamp(28px,4vw,56px);background:var(--g1);transform:rotate(45deg);opacity:.7}
+@keyframes marq{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.marq div{animation:none}}
+
+section.band{padding-block:clamp(70px,10vw,140px)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:24px;overflow:hidden;margin-top:40px}
+.stats div{background:#050505;padding:28px 26px}
+.stats b{display:block;font:900 clamp(40px,5vw,60px)/1 "Nunito Sans",sans-serif;letter-spacing:-2px;margin-bottom:10px}
+
+/* the whole trip: vertical scroll slides the cards sideways */
+#trip{position:relative}
+#trip .pin{display:flex;flex-direction:column;justify-content:center}
+.trackhead{padding:0 max(6vw,20px);margin:0 auto 22px;max-width:1240px;width:100%}
+.trackhead h2{margin:0}
+.track{display:flex;gap:16px;padding:0 max(6vw,20px);will-change:transform}
+.card{flex:0 0 min(78vw,400px);height:min(60svh,560px);border-radius:26px;position:relative;overflow:hidden;background:#0c0c0c;border:1px solid var(--line)}
+.card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.card::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 35%,rgba(0,0,0,.92))}
+.card .t{position:absolute;z-index:1;left:22px;right:22px;bottom:22px}
+.card .t h3{font-size:32px;margin-bottom:6px}
+.card .t p{font-size:15px;color:rgba(255,255,255,.78);margin:0}
+.card .t small{display:inline-block;margin-top:10px;font-size:13px;color:var(--g1)}
+.card.word{display:grid;place-items:center;background:radial-gradient(120% 90% at 50% 20%,#2a2010 0%,#080808 60%)}
+.card.word .big{font:900 clamp(90px,16vw,150px)/1 "Nunito Sans",sans-serif;letter-spacing:-6px;background:var(--metal);-webkit-background-clip:text;background-clip:text;color:transparent;transform:translateY(-40px)}
+.progress{height:2px;background:rgba(255,255,255,.1);margin:26px max(6vw,20px) 0;border-radius:2px;overflow:hidden}
+.progress i{display:block;height:100%;width:0;background:var(--gold2)}
+
+.about{display:grid;gap:40px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:900px){.about{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);align-items:center;gap:70px}}
+.vid{position:relative;aspect-ratio:9/16;max-width:400px;width:100%;margin:0 auto;border-radius:28px;overflow:hidden;border:1px solid var(--line);box-shadow:0 40px 100px rgba(0,0,0,.8)}
+.vid img,.vid video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.vid::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 50%,rgba(0,0,0,.8))}
+.vid .play{position:absolute;z-index:1;left:50%;top:50%;width:84px;height:84px;margin:-42px 0 0 -42px;border-radius:50%;background:var(--gold);display:grid;place-items:center;box-shadow:0 0 0 14px rgba(240,203,113,.18)}
+.vid .play::after{content:"";border-left:22px solid var(--gtext);border-top:13px solid transparent;border-bottom:13px solid transparent;margin-left:7px}
+.vid .cap{position:absolute;z-index:1;left:20px;right:20px;bottom:18px;font-size:14px;color:rgba(255,255,255,.85)}
+
+.mods{margin-top:44px;border-top:1px solid var(--line)}
+.mod{display:grid;grid-template-columns:110px minmax(0,1fr);gap:16px;align-items:baseline;padding:20px 0;border-bottom:1px solid var(--line)}
+.mod small{color:var(--g1);font-size:14px}
+.mod span{font:800 clamp(20px,2.6vw,30px)/1.15 "Nunito Sans",sans-serif;letter-spacing:-.6px}
+.mod.hi span{background:var(--metal);-webkit-background-clip:text;background-clip:text;color:transparent}
+.inc{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;list-style:none;padding:0;margin:50px 0 0}
+.inc li{padding:22px;border-radius:20px;background:linear-gradient(160deg,#141414,#070707);border:1px solid rgba(255,255,255,.08)}
+.inc b{display:block;font-size:18px;margin-bottom:4px}
+.inc i{display:block;width:30px;height:30px;border-radius:50%;background:var(--gold);margin-bottom:16px;position:relative}
+.inc i::after{content:"";position:absolute;left:11px;top:7px;width:7px;height:13px;border:solid var(--gtext);border-width:0 2.5px 2.5px 0;transform:rotate(45deg)}
+
+.gal{display:grid;grid-template-columns:1fr 1.25fr 1fr;gap:8px;margin-top:36px;height:min(110vw,760px)}
+.gal.gal2{grid-template-columns:1fr 1fr;height:min(90vw,620px);margin-top:8px}
+@media(min-width:900px){.gal.gal2{grid-template-columns:1fr 1fr;height:620px;margin-top:12px}}
+.gal figure{margin:0;border-radius:22px;overflow:hidden;border:1px solid var(--line);position:relative;background:#0c0c0c}
+.gal img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.12);transition:transform 1.6s cubic-bezier(.2,.7,.2,1)}
+.gal.in img{transform:scale(1)}
+.gal figcaption{position:absolute;left:14px;bottom:12px;z-index:1;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.8)}
+@media(min-width:900px){.gal{grid-template-columns:1fr 1.25fr 1fr;gap:12px;height:660px}}
+@media(prefers-reduced-motion:reduce){.gal img{transform:none;transition:none}}
+.crew{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:36px}
+.crew figure{margin:0;position:relative;border-radius:20px;overflow:hidden;border:1px solid var(--line);aspect-ratio:4/5;background:#0c0c0c}
+.crew img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+@media(min-width:900px){.crew{grid-template-columns:repeat(4,1fr);gap:12px}}
+.tst{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-top:36px}
+.tst article{border-radius:22px;overflow:hidden;border:1px solid var(--line);background:#080808;display:flex;flex-direction:column}
+.tst .media{position:relative;aspect-ratio:4/5;background:#0c0c0c}
+.tst .media img,.tst .media video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tst .q{padding:20px 22px 24px}
+.tst .q p{margin:0 0 12px;font-size:16px;color:rgba(255,255,255,.86)}
+.tst .q b{display:block;font-size:15px}
+.tst .q small{color:var(--g1);font-size:13px}
+.break{position:relative;height:90svh;min-height:520px;overflow:hidden;display:flex;align-items:flex-end}
+.break .ph{position:absolute;inset:-12% 0;background:center 58%/cover no-repeat;will-change:transform}
+.break::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#000 0%,rgba(0,0,0,.1) 30%,rgba(0,0,0,.25) 60%,#000 100%)}
+.break .wrap{position:relative;z-index:1;width:100%;padding-bottom:60px}
+.break h2{max-width:820px}
+
+.tiers{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:16px;margin-top:44px;max-width:860px}
+.tier{border-radius:26px;padding:30px;background:#080808;border:1px solid rgba(255,255,255,.1);display:flex;flex-direction:column}
+.tier.main{background:linear-gradient(#080808,#080808) padding-box,var(--gold2) border-box;border:1.5px solid transparent;box-shadow:0 30px 90px rgba(240,203,113,.14)}
+.tier .badge{align-self:flex-start;font-size:12px;font-weight:800;text-transform:uppercase;color:var(--gtext);background:var(--gold);padding:5px 12px;border-radius:999px;margin-bottom:16px}
+.price{font:900 64px/1 "Nunito Sans",sans-serif;letter-spacing:-2.5px;margin:10px 0 2px}
+.tier ul{list-style:none;padding:0;margin:20px 0 26px;color:rgba(255,255,255,.78)}
+.tier li{padding:9px 0 9px 26px;border-top:1px solid rgba(255,255,255,.07);position:relative;font-size:15px}
+.tier li::before{content:"";position:absolute;left:2px;top:17px;width:8px;height:8px;border-radius:50%;background:var(--g1)}
+.tier .btn{margin-top:auto}
+.note{margin-top:22px;font-size:14px;color:var(--mute);max-width:820px}
+
+details{border-bottom:1px solid var(--line);padding:20px 0}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;font:800 19px/1.3 "Nunito Sans",sans-serif;letter-spacing:-.3px;min-height:28px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--g1);font-size:26px;line-height:1;transition:transform .25s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{margin:12px 0 0;color:var(--mute)}
+
+.final{position:relative;text-align:center;overflow:hidden}
+.final .glow{position:absolute;left:50%;top:50%;width:900px;height:900px;margin:-450px 0 0 -450px;background:radial-gradient(circle,rgba(240,203,113,.16),transparent 60%);pointer-events:none}
+.final .wrap{position:relative}
+.final .lede{margin-inline:auto}
+footer{border-top:1px solid var(--line);padding:46px 0 calc(90px + env(safe-area-inset-bottom));color:var(--mute);font-size:13px;background:#000}
+footer p{max-width:920px}
+.sticky-cta{position:fixed;z-index:19;left:12px;right:12px;bottom:max(12px,env(safe-area-inset-bottom));display:flex;transform:translateY(140%);transition:transform .35s}
+.sticky-cta.on{transform:none}
+.sticky-cta .btn{flex:1}
+@media(min-width:900px){.sticky-cta{display:none}}
+@media(prefers-reduced-motion:reduce){.btn,.sticky-cta,summary::after{transition:none}.sweep{display:none}}
+.fx h2{ font-size:clamp(28px,4.4vw,44px); margin-bottom:14px; }
+.fx .video{ position:relative; width:min(420px,100%); margin:0 auto; aspect-ratio:9/16; border-radius:22px; overflow:hidden; border:2px solid var(--gold); box-shadow:0 30px 120px rgba(240,203,113,.18); background:#000; }
+.fx .video video{ width:100%; height:100%; object-fit:cover; display:block; }
+.fx .play{ position:absolute; z-index:2; inset:0; margin:auto; width:96px; height:96px; border-radius:50%; border:0; cursor:pointer; background:linear-gradient(135deg,var(--gold2),var(--gold)); box-shadow:0 0 0 14px rgba(240,203,113,.18); display:grid; place-items:center; }
+.fx .play svg{ margin-left:6px; }
+.fx .video.playing .play,.fx .video.playing .vlabel{ display:none; }
+.fx .vlabel{ position:absolute; z-index:2; left:0; right:0; bottom:20px; font-weight:700; font-size:14px; letter-spacing:.18em; color:var(--gold); text-transform:uppercase; text-shadow:0 2px 8px #000; }
+.fx .under{ margin-top:30px; display:flex; flex-direction:column; align-items:center; gap:10px; color:var(--mute); font-size:14px; }
+.fx .appgrid{ display:grid; grid-template-columns:minmax(260px,330px) 1fr; gap:40px; align-items:center; max-width:1000px; margin:40px auto 0; text-align:left; }
+.fx .phone{ border:2px solid var(--gold); border-radius:38px; padding:16px; background:linear-gradient(160deg,#1a1408,#000 70%); box-shadow:0 30px 120px rgba(240,203,113,.18); }
+.fx .phone .bar{ display:flex; justify-content:space-between; align-items:center; font-size:13px; color:var(--mute); margin:4px 6px 14px; }
+.fx .phone .coins{ font-family:'Nunito Sans'; font-weight:900; color:var(--gold); font-size:15px; }
+.fx .phone .rank{ border:1px solid #3a2e12; border-radius:18px; padding:14px; margin-bottom:12px; background:var(--card); }
+.fx .phone .rank b{ font-family:'Nunito Sans'; font-weight:900; color:var(--gold); }
+.fx .meter{ height:10px; border-radius:99px; background:#262014; margin-top:10px; overflow:hidden; }
+.fx .meter i{ display:block; height:100%; width:62%; background:linear-gradient(90deg,var(--gold2),var(--gold)); }
+.fx .lb{ list-style:none; padding:0; margin:0; }
+.fx .lb li{ display:flex; justify-content:space-between; padding:10px 12px; border-radius:12px; font-size:14px; color:#d9d1c0; }
+.fx .lb li:first-child{ background:rgba(240,203,113,.12); color:var(--gold); font-weight:700; }
+.fx .feats{ display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+.fx .feat{ border:1px solid #3a2e12; border-radius:20px; padding:20px; background:var(--card); }
+.fx .feat b{ display:block; font-family:'Nunito Sans'; font-weight:900; font-size:18px; color:var(--gold); margin-bottom:4px; }
+.fx .feat span{ color:#d9d1c0; font-size:15px; }
+.fx .proof{ display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:22px; max-width:1040px; margin:40px auto 0; text-align:left; }
+.fx .proof figure{ margin:0; border-radius:22px; overflow:hidden; border:1px solid #3a2e12; background:var(--card); }
+.fx .proof img,.fx .proof video{ width:100%; aspect-ratio:3/4; object-fit:cover; display:block; background:#000; }
+.fx .proof figcaption{ padding:16px 18px 20px; }
+.fx .proof figcaption b{ display:block; font-family:'Nunito Sans'; font-weight:900; font-size:19px; color:var(--gold); margin-bottom:4px; }
+.fx .proof figcaption span{ color:#d9d1c0; font-size:15px; }
+.fx .soldbar{ display:flex; gap:14px; align-items:center; max-width:760px; margin:26px auto 0; padding:12px; border:1px solid #3a2e12; border-radius:18px; background:var(--card); text-align:left; }
+.fx .soldbar img{ width:74px; height:74px; object-fit:cover; border-radius:12px; }
+.fx .soldbar span{ color:#d9d1c0; font-size:15px; }
+.fx section{ padding:84px 0; border-bottom:1px solid var(--line); }
+.fx .center{ text-align:center; }
+.fx .lead{ color:#d9d1c0; max-width:720px; margin:0 auto; font-size:19px; }
+.fx .stack{ display:grid; gap:22px; max-width:760px; margin:40px auto 0; }
+.fx .ocard{ border-radius:26px; padding:32px; border:1px solid #3a2e12; background:linear-gradient(160deg,#1a1408,#000 70%); position:relative; }
+.fx .partner{ opacity:.92; }
+.fx .tag{ display:inline-block; font-weight:700; font-size:12px; letter-spacing:.2em; padding:6px 12px; border-radius:99px; border:1px solid var(--gold); color:var(--gold); margin-bottom:14px; }
+.fx .ocard h3{ font-size:30px; margin-bottom:6px; }
+.fx .price{ font-family:'Nunito Sans'; font-weight:900; font-size:44px; color:var(--gold); }
+.fx .price small{ font-size:16px; color:var(--mute); font-weight:700; letter-spacing:.04em; }
+.fx ul.perks{ list-style:none; margin:18px 0 24px; display:grid; gap:10px; }
+.fx ul.perks li{ padding-left:30px; position:relative; }
+.fx ul.perks li::before{ content:'✓'; position:absolute; left:0; top:0; color:var(--gold); font-weight:900; }
+.fx .main{ border:2px solid var(--gold); box-shadow:0 30px 120px rgba(240,203,113,.2); background:linear-gradient(160deg,#2a1f08,#000 75%); }
+.fx .ribbon{ position:absolute; top:-15px; left:50%; transform:translateX(-50%); white-space:nowrap; background:linear-gradient(135deg,var(--gold2),var(--gold)); color:#422F00; font-weight:900; font-family:'Nunito Sans'; font-size:13px; letter-spacing:.16em; padding:7px 18px; border-radius:99px; }
+.fx .strike{ display:flex; align-items:baseline; gap:16px; flex-wrap:wrap; }
+.fx .strike s{ color:var(--mute); font-size:26px; font-family:'Nunito Sans'; font-weight:800; text-decoration-color:#E5484D; text-decoration-thickness:3px; }
+.fx .main .price{ font-size:68px; }
+.fx .fine{ color:var(--mute); font-size:13px; margin-top:12px; }
+.fx .grid3{ display:grid; grid-template-columns:repeat(3,1fr); gap:18px; margin-top:42px; }
+.fx .step{ border:1px solid var(--line); border-radius:22px; padding:26px; background:var(--card); }
+.fx .step b{ font-family:'Nunito Sans'; font-size:44px; color:var(--gold); display:block; line-height:1; margin-bottom:8px; }
+.fx .step h3{ font-size:21px; margin-bottom:6px; }
+.fx .step p{ color:var(--mute); font-size:15px; }
+.fx .strip{ display:grid; grid-template-columns:repeat(4,1fr); gap:12px; margin-top:40px; }
+.fx .strip img{ width:100%; aspect-ratio:3/4; object-fit:cover; border-radius:18px; border:1px solid var(--line); }
+.fx .wins{ display:grid; grid-template-columns:repeat(3,1fr); gap:18px; margin-top:40px; }
+.fx .win{ border:1px solid #3a2e12; border-radius:22px; padding:24px; background:var(--card); }
+.fx .win .amt{ font-family:'Nunito Sans'; font-weight:900; font-size:34px; color:var(--gold); }
+.fx .win p{ color:#d9d1c0; margin:6px 0 12px; }
+.fx .win small{ color:var(--mute); font-weight:700; letter-spacing:.08em; font-size:12px; text-transform:uppercase; }
+.fx details{ border:1px solid var(--line); border-radius:18px; padding:20px 24px; background:var(--card); max-width:760px; margin:12px auto 0; }
+.fx summary{ cursor:pointer; font-weight:700; font-size:18px; list-style:none; display:flex; justify-content:space-between; gap:16px; }
+.fx summary::after{ content:'+'; color:var(--gold); font-size:24px; line-height:1; }
+.fx details[open] summary::after{ content:'–'; }
+.fx details p{ color:#d9d1c0; margin-top:10px; }
+.fx .guarantee{ max-width:760px; margin:0 auto; text-align:center; border:2px solid var(--gold); border-radius:28px; padding:40px 30px; background:radial-gradient(ellipse at top,#2a1f08,#000 70%); }
+.fx .seal{ width:84px; height:84px; margin:0 auto 18px; border-radius:50%; display:grid; place-items:center; background:linear-gradient(135deg,var(--gold2),var(--gold)); color:#422F00; font-family:'Nunito Sans'; font-weight:900; font-size:34px; }
+@media (max-width:760px){.fx .appgrid{ grid-template-columns:1fr; }
+.fx .phone{ max-width:330px; margin:0 auto; }
+.fx .feats{ grid-template-columns:1fr; }}
+@media (max-width:760px) {.fx .grid3,.fx .wins,.fx .proof{ grid-template-columns:1fr; }
+.fx .strip{ grid-template-columns:repeat(2,1fr); }
+.fx .ocard{ padding:26px 22px; }
+.fx .main .price{ font-size:56px; }
+.fx section{ padding:64px 0; }}.fx .gta{position:relative;overflow:hidden;background:linear-gradient(180deg,#000 0%,#2a0f3d 28%,#7a2a5c 52%,#e0735a 74%,#000 100%)}
+.fx .gta::before{content:"";position:absolute;inset:0;background:radial-gradient(60% 40% at 50% 62%,rgba(255,170,90,.35),transparent 70%),repeating-linear-gradient(0deg,rgba(0,0,0,.18) 0 2px,transparent 2px 5px);pointer-events:none}
+.fx .gta .wrap{position:relative}
+.fx .mission{display:inline-block;font:900 13px/1 'Nunito Sans',sans-serif;letter-spacing:.24em;text-transform:uppercase;color:#422F00;background:linear-gradient(135deg,#AE8625,#F0CB71);padding:10px 18px;border-radius:6px;transform:skew(-8deg);margin-bottom:22px;box-shadow:0 8px 30px rgba(0,0,0,.5)}
+.fx .gtah{font-size:clamp(44px,9vw,96px);font-style:italic;text-transform:uppercase;letter-spacing:-.02em;line-height:.95;text-shadow:0 6px 0 rgba(0,0,0,.55),0 0 40px rgba(255,120,160,.35)}
+.fx .gtasub{font:800 clamp(18px,2.4vw,24px)/1.3 'Nunito Sans',sans-serif;color:#fff;margin:6px auto 16px;max-width:640px}
+.fx .gta .lead{color:#f3e6ee}
+.fx .gta .video{border-color:#F0CB71;box-shadow:0 30px 120px rgba(255,120,160,.35)}
+
+.fx{--card:#0d0b07;--ink:#F6F1E7;--gold:#F0CB71;--gold2:#AE8625;--line:#262014}
+.fx .btn:not(.ghost){background:linear-gradient(135deg,#AE8625,#F0CB71 55%,#C9A043);color:#422F00}
+.fx section{border-bottom:0}
+.fx h2{font-family:'Nunito Sans',system-ui,sans-serif;font-weight:900;line-height:1.06;letter-spacing:-0.01em;font-size:clamp(30px,5vw,54px);margin-bottom:14px}
+.fx .kicker{font-weight:700;font-size:13px;letter-spacing:.28em;color:var(--gold);text-transform:uppercase;margin-bottom:10px}
+.fx .gold{color:var(--gold)}
+.fx .ocard h3{font-family:'Nunito Sans';font-weight:900}
+.fx .ghost{background:transparent;color:var(--gold);border:2px solid var(--gold);box-shadow:none}
+.fx .price{letter-spacing:0;margin:0;line-height:1.1}
+.fx details{border:1px solid var(--line);border-radius:18px;padding:20px 24px;background:var(--card);max-width:760px;margin:12px auto 0;text-align:left}
+.fx .video video{position:static}
+.fx .appvid{width:100%;display:block;border-radius:30px;aspect-ratio:9/16;object-fit:cover;background:#000}
+
+.mods{margin-top:44px;border-top:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:18px}
+.cv{margin:0;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:#0b0905;transition:transform .25s}
+.cv:hover{transform:translateY(-4px)}
+.cv img{width:100%;aspect-ratio:730/376;object-fit:cover}
+.cv figcaption{padding:12px 16px 16px}
+.cv small{display:block;color:var(--g1);font-size:13px}
+.cv span{font:800 18px/1.2 "Nunito Sans",sans-serif}
+.cv.hi{border-color:var(--g1)}
+.lkimg{position:relative}
+.lkimg img{filter:brightness(.55) saturate(.6)}
+.lock{position:absolute;left:50%;top:50%;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#AE8625,#F0CB71);box-shadow:0 0 0 6px rgba(240,203,113,.18),0 10px 40px rgba(0,0,0,.6);animation:lkp 2.6s ease-in-out infinite}
+@keyframes lkp{0%,100%{box-shadow:0 0 0 6px rgba(240,203,113,.18),0 10px 40px rgba(0,0,0,.6)}50%{box-shadow:0 0 0 14px rgba(240,203,113,.06),0 10px 40px rgba(0,0,0,.6)}}
+@media (prefers-reduced-motion:reduce){.lock{animation:none}}
+.cv.lk span{color:var(--mute)}
+@media(max-width:700px){.mods{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin-inline:calc(-1*max(6vw,20px));padding-inline:max(6vw,20px);scrollbar-width:none}.cv{flex:0 0 82%;scroll-snap-align:center}}
+
+@media(min-width:900px){#hero .hcopy>*{max-width:min(560px,42vw)}#hero .hcopy h1{font-size:clamp(40px,4.3vw,66px);letter-spacing:-1.5px}#hero .ph{inset:-4% -4% -4% 40%}}
+@media(max-width:899px){#hero .hcopy h1{font-size:min(9.4vw,40px)}#hero .hcopy .lede{font-size:15px}#hero .eyebrow{display:none}}
+.hmission{display:inline-block;font:900 12px/1 'Nunito Sans',sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#422F00;background:linear-gradient(135deg,#AE8625,#F0CB71);padding:9px 16px;border-radius:6px;transform:skew(-8deg);margin-bottom:14px;box-shadow:0 8px 30px rgba(0,0,0,.5)}
+.hud{display:flex;gap:10px;align-items:center;margin:14px 0 6px;flex-wrap:wrap}
+.hud .mp{font:900 italic clamp(18px,3vw,26px)/1 'Nunito Sans',sans-serif;text-transform:uppercase;letter-spacing:.02em;color:#F0CB71;text-shadow:0 3px 0 #000,0 0 24px rgba(240,203,113,.45);animation:mpIn 1s .6s both cubic-bezier(.2,1.6,.4,1)}
+.hud .cn{font:800 13px/1 'DM Sans',sans-serif;color:#fff;border:1px solid rgba(240,203,113,.6);background:rgba(0,0,0,.45);padding:8px 12px;border-radius:99px;animation:mpIn .8s 1.2s both ease-out}
+@keyframes mpIn{0%{opacity:0;transform:scale(1.8) rotate(-4deg)}100%{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.hud .mp,.hud .cn{animation:none}}
+.appstrip{position:relative;padding:70px 0;background:repeating-linear-gradient(0deg,rgba(0,0,0,.2) 0 2px,transparent 2px 5px),linear-gradient(180deg,#000 0%,#2a0f3d 35%,#7a2a5c 62%,#c9624f 85%,#000 100%);border-top:1px solid rgba(240,203,113,.15);border-bottom:1px solid rgba(240,203,113,.15)}
+.aswrap{max-width:1100px;margin:0 auto;padding:0 max(6vw,20px);display:grid;grid-template-columns:300px 1fr;gap:48px;align-items:center}
+.asph{border:2px solid #F0CB71;border-radius:34px;padding:8px;background:#0b0b0b;box-shadow:0 30px 90px rgba(240,203,113,.18);transform:rotate(-3deg)}
+.asph img{width:100%;display:block;border-radius:26px}
+.ascopy h2{font-size:clamp(34px,5.4vw,60px);margin:4px 0 14px;font-style:italic;text-transform:uppercase;letter-spacing:-.02em;line-height:.95;text-shadow:0 5px 0 rgba(0,0,0,.55),0 0 40px rgba(255,120,160,.35)}
+.ascopy h2 .gt{text-shadow:none;filter:drop-shadow(0 4px 0 rgba(0,0,0,.6))}
+.ascopy p{color:rgba(255,255,255,.8);font-size:17px;max-width:560px}
+.ascopy ul{list-style:none;padding:0;margin:20px 0 26px;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ascopy li{background:#0f0d08;border:1px solid rgba(240,203,113,.22);border-radius:14px;padding:12px 14px;color:rgba(255,255,255,.75);font-size:14px}
+.ascopy li b{display:block;color:#F0CB71;font-size:15px;margin-bottom:2px}
+@media(max-width:800px){.aswrap{grid-template-columns:1fr;gap:30px}.asph{max-width:230px;margin:0 auto}.ascopy{text-align:center}.ascopy p{margin:0 auto}.ascopy ul{text-align:left}}
+</style>
+</head>
+<body>
+
+<header id="hdr">
+  <a class="logo" href="#hero" aria-label="PLUG University"><span class="wm"><b><span class="g">PL</span><span class="u" aria-hidden="true">🔌</span><span class="g">G</span></b><i>UNIVERSITY</i></span></a>
+  <a class="btn cta" href="https://www.skool.com/plug-university-9938/about">Join now</a>
+</header>
+
+<main>
+  <!-- HERO. To swap the photo, change data-src (for example img/mclaren-jet.jpg). -->
+  <section id="hero">
+    <div class="pin">
+      <div class="ph" id="heroPh" data-src="img/porsche-jet.jpg"></div>
+      <div class="sweep" id="sweep"></div>
+      <div class="shade"></div>
+      <div class="dark" id="heroDark"></div>
+      <div class="hcopy" id="hcopy">
+        <p class="eyebrow">The luxury concierge and broker blueprint by Vinny Calvanese</p>
+        <h1><span>Book the car.</span><span>The jet. The villa.</span><span class="gt">Pass the mission.</span><span class="gt">Get paid.</span></h1>
+        <p class="lede">PLUG University teaches you to book exotic cars, private jets, villas, yachts and nightlife for high end clients, and to earn commission as a broker on assets you don't own. All from your phone. It's real life GTA without the crime: every deal is a mission, and the money is real.</p>
+        <div class="ctas">
+          <a class="btn cta" href="#join">Start mission 1</a>
+          <a class="btn ghost" href="#watch">Watch the video</a>
+        </div>
+        <p class="small">Results vary. Income is not guaranteed. See the earnings disclaimer below.</p>
+      </div>
+      <div class="scrollcue">Scroll</div>
+    </div>
+  </section>
+
+  <div class="marq" aria-hidden="true"><div id="marq"></div></div>
+<section class="appstrip"><div class="aswrap">
+  <div class="asph"><img src="img/app-leaderboard.png" alt="The PLUG app leaderboard" loading="lazy"></div>
+  <div class="ascopy">
+    <div class="hmission">The PLUG app · $47/mo</div>
+    <h2>Download the app.<br>Play GTA in <span class="gt">real life.</span></h2>
+    <p>Your missions live on your phone. Log every booking in your own CRM, let PLUG AI write your follow ups, and when the client pays Vinny verifies it: you pass the mission, earn your PLUG coin and land on the Wins board.</p>
+    <ul><li><b>Pass missions</b> Every real deal is a mission</li><li><b>Earn coins</b> Climb Bronze, Silver, Gold</li><li><b>Win prizes</b> Cash, trips and experiences</li><li><b>Built in CRM</b> Bookings, follow ups, paid and verified</li></ul>
+    <a class="btn ghost" href="#app">See the app · $47/mo</a>
+  </div>
+</div></section>
+
+<div class="fx"><section id="watch" class="gta"><div class="wrap center">
+    <div class="mission">Mission 1 · Become the Plug</div>
+    <h2 class="gtah">Live the GTA life.<br><span class="gold">Without the crime.</span></h2>
+    <p class="gtasub">How I broker cars, yachts, villas and jets I don't own</p>
+    <p class="lead" style="margin-bottom:34px">Same lifestyle, all legit deals, and the money is real. Watch how I do it in Miami, and how you can do it in your city.</p>
+    <div class="video" id="vsl">
+      <video id="vslVideo" src="gta-life-polo.mp4" poster="img/vsl-poster-polo.jpg" playsinline preload="metadata" aria-label="Vinny in sunglasses and a 3% Lux polo driving a convertible in Miami"></video>
+      <button class="play" id="vslPlay" aria-label="Play the video with sound">
+        <svg width="34" height="38" viewBox="0 0 34 38"><path d="M2 2l30 17L2 36z" fill="#422F00"/></svg>
+      </button>
+      <div class="vlabel">▶ Tap to watch with sound</div>
+    </div>
+    
+    <div class="under"><a class="btn cta" href="#join">Get instant access</a></div>
+  </div></section></div>
+
+
+  <section class="band">
+    <div class="wrap">
+      <p class="eyebrow">Why learn from Vinny</p>
+      <h2>Everyone else was the car guy, the yacht guy or the villa guy. <span class="gt">I'm the guy who has it all.</span></h2>
+      <div class="stats">
+        <div><b class="gt">~10 yrs</b><span class="small">in the luxury concierge business</span></div>
+        <div><b class="gt">Hundreds</b><span class="small">of deals closed by Vinny</span></div>
+        <div><b class="gt">$500 to $250K+</b><span class="small">Vinny's range per deal</span></div>
+      </div>
+    </div>
+  </section>
+<div class="fx"><section data-s="2">
+  <div class="wrap center">
+    <div class="kicker">Meet Vinny the Plug 🔌</div>
+    <h2>First I became the guy to call. <span class="gold">Then I built 3% Lux.</span></h2>
+    <p class="lead">I built my name as Vinny the Plug, the guy you call for anything, anytime. A car tonight, a yacht tomorrow, a jet next week. Ten years and hundreds of deals later, that reputation became 3% Lux, my luxury brand for cars, yachts, villas, jets and nightlife. Now I'm handing you the blueprint.</p>
+    <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:16px;margin-top:30px">
+      <img src="img/vinny-ferrari-skyline.jpg" alt="Vinny in a navy blazer leaning on a white Ferrari with the Miami skyline behind him" loading="lazy" style="width:min(420px,100%);aspect-ratio:4/5;object-fit:cover;object-position:60% center;border-radius:22px;border:1px solid #3a2e12">
+      <img src="img/vinny-3lux-ferrari-488.jpg" alt="Vinny in a 3% Lux polo in front of a red Ferrari 488 Spider at night" loading="lazy" style="width:min(420px,100%);aspect-ratio:4/5;object-fit:cover;object-position:center 40%;border-radius:22px;border:1px solid #3a2e12">
+    </div>
+  </div>
+</section>
+<section data-s="2">
+  <div class="wrap center">
+    <div class="kicker">Real deals, not theory</div>
+    <h2>I don't just teach it. <span class="gold">I close it.</span></h2>
+    <p class="lead">These are my own deals, filmed the day they happened. <span class="gold" style="font-weight:700">Over $600,000 in car sales from just two of them, the Porsche and the Ferrari.</span></p>
+    <div class="proof">
+      <figure>
+        <img src="img/porsche-911-sold-confetti.jpg" alt="Vinny and his client popping confetti in front of the black Porsche 911 Turbo S he sold" loading="lazy">
+        <figcaption><b>Porsche 911 Turbo S: sold</b><span>Out of state client bought it without ever seeing it in person. Closed with a bottle of 1942 and confetti.</span></figcaption>
+      </figure>
+      <figure>
+        <img src="img/ferrari-488-sold.jpg" alt="Vinny and his client in front of the red Ferrari 488 Spider he sold" loading="lazy">
+        <figcaption><b>Ferrari 488 Spider: sold</b><span>Another happy client, another deal closed the 3% Lux way.</span></figcaption>
+      </figure>
+      <figure>
+        <img src="img/private-jet-booked.jpg" alt="Vinny with the clients he booked a private jet for, on the way to the plane" loading="lazy" style="object-position:center 30%">
+        <figcaption><b>Jet clients</b><span>Private jet booked.</span></figcaption>
+      </figure>
+      <figure>
+        <video src="proof-mclaren-gt.mp4" poster="img/mclaren-jet.jpg" controls playsinline preload="none" aria-label="McLaren GT sale, jet to Turks and Caicos, car delivered to the plane"></video>
+        <figcaption><b>One client, three deals</b><span>Sold him a McLaren GT, booked his jet to Turks and Caicos, and delivered the car right to the plane.</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section></div>
+
+
+  <section class="band" id="garage" style="padding-top:0">
+    <div class="wrap">
+      <h2>This is Vinny's everyday. <span class="gt">Now it's your playbook.</span></h2>
+      <div class="gal" id="gal">
+        <figure><img src="img/lambo-bw.jpg" alt="Vinny on the phone behind the wheel of a black convertible" loading="lazy" style="object-position:62% 22%"></figure>
+        <figure class="g1"><img src="img/lambo-3lux.jpg" alt="Vinny in front of a white supercar with 3% Lux on the windshield" loading="lazy" style="object-position:50% 40%"></figure>
+        <figure><img src="img/lambo-black.jpg" alt="Vinny in a black convertible on a palm-lined drive" loading="lazy" style="object-position:57% 46%"></figure>
+      </div>
+      <div class="gal gal2" id="gal2">
+        <figure><img src="img/rolls-blue.jpg" alt="Vinny in the back of a Rolls-Royce with a blue interior" loading="lazy" style="object-position:50% 40%"></figure>
+        <figure><img src="img/maybach-point.jpg" alt="Vinny in the back seat of a Maybach" loading="lazy" style="object-position:50% 40%"></figure>
+      </div>
+      <div class="gal gal2 in" style="grid-template-columns:1fr">
+        <figure><img src="img/jetski.jpg" alt="Riding a blue jet ski through the spray, with the city skyline behind" loading="lazy" style="object-position:50% 54%"></figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="trip">
+    <div class="pin">
+      <div class="trackhead"><p class="eyebrow">The whole trip</p><h2>One client. <span class="gt">Every booking.</span></h2></div>
+      <div class="track" id="track"></div>
+      <div class="progress"><i id="prog"></i></div>
+    </div>
+  </section>
+
+  <section class="band" id="crew" style="padding-top:0">
+    <div class="wrap">
+      <p class="eyebrow">On the job</p>
+      <h2>This business runs on people. <span class="gt">Here's mine.</span></h2>
+      <div class="crew">
+        <figure><img src="img/with-night-walk.jpg" alt="Vinny in a navy blazer walking downtown at night with friends" loading="lazy" style="object-position:62% 45%"></figure>
+        <figure><img src="img/with-mclaren-jet.jpg" alt="Vinny and a partner by a blue supercar and a private jet" loading="lazy" style="object-position:52% 50%"></figure>
+        <figure><img src="img/with-night.jpg" alt="Vinny with friends on a night out" loading="lazy" style="object-position:50% 55%"></figure>
+        <figure><img src="img/with-boatshow.jpg" alt="Vinny walking the docks at a yacht show" loading="lazy" style="object-position:35% 50%"></figure>
+      </div>
+    </div>
+  </section>
+<div class="fx"><section data-s="2">
+  <div class="wrap center">
+    <div class="kicker">The PLUG model</div>
+    <h2>The money isn't in owning the car. <span class="gold">It's in owning the client.</span></h2>
+    <p class="lead">Most people think they need $200k for a fleet. They finance one car, insurance eats them alive, and they quit. The brokers who win own the connection instead.</p>
+    <div class="grid3">
+      <div class="step"><b>1</b><h3>Build your vendors</h3><p>Owners with cars, yachts, villas and jets who need bookings. You bring them clients, they give you broker rates.</p></div>
+      <div class="step"><b>2</b><h3>Find clients who spend</h3><p>Clubs, promoters, hotels, events, birthdays and Instagram. Get in front of people who already book luxury.</p></div>
+      <div class="step"><b>3</b><h3>Close and keep the spread</h3><p>The right price, the right contract, the deposit up front. $500 to $5,000 a deal without buying a car.</p></div>
+    </div>
+    </div>
+</section></div>
+
+
+  <!-- TESTIMONIALS. Hidden until real ones are added to the testimonials list in the script below. -->
+  <section class="band" id="testimonials" style="padding-top:0" hidden>
+    <div class="wrap">
+      <p class="eyebrow">In their words</p>
+      <h2>What clients and members <span class="gt">say about Vinny.</span></h2>
+      <div class="tst" id="tst"></div>
+      <p class="note">Results vary. These are individual experiences, not typical results.</p>
+    </div>
+  </section>
+
+  
+
+  <section class="band" id="learn" style="padding-top:0">
+    <div class="wrap">
+      <p class="eyebrow">What you'll learn</p>
+      <h2>12 modules. From first booking <span class="gt">to broker.</span></h2>
+      <p class="small">The real Blueprint, straight from the classroom.</p>
+      <div class="mods" id="mods"></div>
+      <ul class="inc" id="inc"></ul>
+    </div>
+  </section>
+<div class="fx"><section id="app" data-s="3">
+  <div class="wrap center">
+    <div class="kicker">The PLUG app · $47 a month</div>
+    <h2>Run your business from the PLUG app. <span class="gold">Close deals, stack coins, win real prizes.</span></h2>
+    <p class="lead">You get all the tools, and the CRM alone is worth the $47. Every deal you close earns you a PLUG coin, moves you up the leaderboard and unlocks cash, prizes and experiences.</p>
+    <p style="margin:24px 0 0"><a class="btn" href="#app-offer">Get the app · $47/mo</a></p>
+    <div class="appgrid">
+      <div class="phone" style="padding:8px"><video class="appvid" src="app-walkthrough.mp4" poster="img/app-leaderboard.png" autoplay muted loop playsinline preload="metadata" aria-label="Walkthrough of the PLUG members app"></video></div>
+      <div class="feats">
+        <div class="feat"><b>Pass missions</b><span>Every real deal is a mission. Close it, get your gold MISSION COMPLETE stamp and earn your coin.</span></div>
+        <div class="feat"><b>Track every deal</b><span>Log your rentals and bookings and watch your numbers grow, module by module.</span></div>
+        <div class="feat"><b>1 deal = 1 PLUG coin</b><span>Climb from Bronze to Silver to Gold. Coins unlock perks, including 1 on 1 calls with me.</span></div>
+        <div class="feat"><b>Weekly leaderboard</b><span>Compete with brokers across the country. Biggest Deal of the Week wins.</span></div>
+        <div class="feat"><b>Cash, prizes and experiences</b><span>Cash rewards, a Lambo for a day, and hit 100 coins to win a trip to Miami with me.</span></div>
+        <div class="feat"><b>Broker chat and wins feed</b><span>Talk shop with other brokers and post your wins.</span></div>
+        <div class="feat"><b>Go live with me</b><span>Join my live deal breakdowns right from the app.</span></div>
+      </div>
+    </div>
+  </div>
+</section></div>
+
+
+  <section class="break">
+    <div class="ph" id="breakPh" data-src="img/red-carpet.jpg"></div>
+    <div class="wrap">
+      <p class="eyebrow">Red carpet to the jet</p>
+      <h2>Your clients want the whole experience. <span class="gt">Be the one who delivers it.</span></h2>
+    </div>
+  </section>
+<div class="fx"><section id="join" data-s="3">
+  <div class="wrap center">
+    <div class="kicker">Three ways to work with me</div>
+    <h2>Pick your lane</h2>
+    <div class="stack" style="text-align:left">
+
+      <div class="ocard partner">
+        <span class="tag">LIMITED SPOTS</span>
+        <h3>PLUG Partner</h3>
+        <div class="price">$5,000 <small style="white-space:nowrap">90 DAYS · 1 ON 1</small></div>
+        <ul class="perks">
+          <li>Weekly 1-on-1 calls with Vinny on your real deals, pricing and leads</li>
+          <li>Direct intros to my car, yacht, villa, jet and chauffeur vendors at broker rates</li>
+          <li>Done with you setup: entity, insurance, contracts, deposits, IG content plan</li>
+          <li>I get on the phone with your clients and close deals with you</li>
+          <li>Partner retreats: private villa meetups with a chef, a full day and night with me and the other Partners</li>
+          <li>Direct text access to me</li>
+        </ul>
+        <a class="btn ghost" href="https://www.instagram.com/3percentlux/" target="_blank" rel="noopener">Apply for PLUG Partner</a><p class="fine">Opens Instagram. Message @3percentlux the word PARTNER with your city and your goals, or email bookings@3percentlux.com.</p>
+      </div>
+
+      <div class="ocard main" data-s="4">
+        <div class="ribbon">MOST POPULAR · START TODAY</div>
+        <span class="tag">THE FULL SYSTEM</span>
+        <h3>PLUG University</h3>
+        <div class="strike"><s>$5,000</s><div class="price">$497</div></div>
+        <p style="margin:6px 0 0;font-weight:700;color:var(--gold)">plus $47 a month for the PLUG app (required)</p>
+        <p style="color:#d9d1c0;margin-top:6px">Not everyone's ready for 1-on-1. So I put the whole system in one place so you can run it yourself.</p>
+        <ul class="perks">
+          <li>The full Blueprint: 12 modules on vendors, pricing, contracts, marketing, closing and scaling</li>
+          <li>My rental agreement, booking and referral contracts, plus the deal and profit tracker</li>
+          <li><b>Team Up:</b> got a client and no car? I fulfill it with you, 50/50. Your first deal can happen this week.</li>
+          <li>Hit 100 PLUG coins and win a trip to Miami with me</li>
+        </ul>
+        <a class="btn cta" style="width:100%" href="https://www.skool.com/plug-university-9938" data-join>Join · $497 + $47/mo app</a>
+        <p class="fine">One weekend rental pays for it. Instant access. Secure checkout on Skool. The PLUG app is required and costs $47 a month on top of the $497.</p>
+      </div>
+
+      <div class="ocard" id="app-offer">
+        <span class="tag">THE TOOLS</span>
+        <h3>PLUG app</h3>
+        <div class="price">$47 <small style="white-space:nowrap">A MONTH</small></div>
+        <p style="color:#d9d1c0;margin-top:6px">All the tools to run your bookings from your phone. The CRM alone is worth it.</p>
+        <ul class="perks">
+          <li><b>Built in CRM:</b> every lead, quote, booking and payment in one place</li>
+          <li>Calculator, contracts, profit tracker and all 12 workbooks</li>
+          <li>PLUG AI to help write your follow ups</li>
+          <li>Broker chat, wins feed and live deal breakdowns with Vinny</li>
+          <li>PLUG coins, the leaderboard, and cash, prizes and experiences</li>
+        </ul>
+        <a class="btn" style="width:100%" href="https://www.instagram.com/3percentlux/" target="_blank" rel="noopener">Get the app · $47/mo</a>
+        <p class="fine">Opens Instagram. Message @3percentlux the word APP and we'll set up your access, or email bookings@3percentlux.com.</p>
+      </div>
+
+    </div>
+    <div class="soldbar"><img src="img/porsche-911-handover.jpg" alt="Vinny gifting his client a bottle of Don Julio 1942 next to the Porsche 911" loading="lazy"><span>Every client gets the full experience. Even a bottle of 1942 on delivery day. Learn it from someone who still closes these deals himself.</span></div>
+  </div>
+</section>
+<section data-s="5">
+  <div class="wrap">
+    <div class="guarantee">
+      <div class="seal">✓</div>
+      <h2 style="font-size:32px">The PLUG promise</h2>
+      <p class="lead">Go through the Blueprint, use the contracts and post your first Team Up mission. If you put in the work and don't see how to make your money back, message me and I'll get on a call and map out your first deal with you.</p>
+    </div>
+  </div>
+</section>
+<section><div class="wrap center">
+    <div class="kicker">Questions</div>
+    <h2>Before you join</h2>
+    <details><summary>Do I need to own cars, yachts or villas?</summary><p>No. The whole model is brokering. You connect clients with owners and keep the spread.</p></details>
+    <details><summary>I'm not in Miami. Does this work in my city?</summary><p>Every city with nightlife, events, hotels and people who spend has demand. The Blueprint shows you how to find the owners and the clients where you live.</p></details>
+    <details><summary>How fast can I make my first deal?</summary><p>It depends on how fast you get in front of clients. Results are not guaranteed. With Team Up, Vinny can fulfill your first client with you, 50/50.</p></details>
+    <details><summary>What's the difference between PLUG University and PLUG Partner?</summary><p>PLUG University ($497, plus $47 a month for the app) is the full system you run yourself, with the app and the community on Skool. PLUG Partner ($5,000) is 90 days of 1 on 1 with Vinny, his vendors, closing deals together and the villa retreats.</p></details>
+    <details><summary>How much is the PLUG app?</summary><p>$47 a month. That covers the CRM, the tools, the broker chat and the leaderboard. It's required with PLUG University, on top of the $497.</p></details>
+    <details><summary>What's the refund policy?</summary><p>All sales are final. Because you get instant access to every lesson and download, there are no refunds.</p></details>
+    <details><summary>Where is this business allowed?</summary><p>Rules on brokering rentals, especially vehicles and charters, vary by state and country. Check your local licensing and insurance rules before you take deposits.</p></details>
+  </div></section></div>
+
+
+  
+
+  
+
+  <section class="band final">
+    <div class="glow"></div>
+    <div class="wrap">
+      <h2>Stop booking one thing. <span class="gt">Book the whole trip.</span></h2>
+      <p class="lede">Join PLUG University on Skool and start with Module 1 today.</p>
+      <div class="ctas" style="justify-content:center"><a class="btn cta" href="https://www.skool.com/plug-university-9938/about">Join PLUG University</a></div>
+      <p class="small">Results vary. Income is not guaranteed.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="logo" href="#hero" aria-label="PLUG University" style="margin-bottom:22px"><span class="wm"><b><span class="g">PL</span><span class="u" aria-hidden="true">🔌</span><span class="g">G</span></b><i>UNIVERSITY</i></span></a>
+    <p><b style="color:#fff">Earnings disclaimer.</b> PLUG University is an educational program. Any income figures or examples describe what is possible, not what is typical or promised. Deal sizes on this page are Vinny's own experience, not student results. Your results depend on your effort, market, experience and many factors outside our control. Most people who buy any business course do not earn significant income. Nothing here is legal, tax or financial advice. Check the licensing, insurance and tax rules where you operate before you take bookings or deposits.</p>
+    <p>Vehicle and brand names seen in photos belong to their owners. This site is not affiliated with or endorsed by Skool, Meta or any vehicle maker.</p>
+    <p>© <span id="yr"></span> PLUG University</p>
+  </div>
+</footer>
+
+<div class="sticky-cta" id="stk"><a class="btn cta" href="https://www.skool.com/plug-university-9938/about">Join PLUG University</a></div>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+// ---------- content ----------
+$('marq').innerHTML=Array(4).fill(['Exotic cars','Private jets','Villas','Yachts','Nightlife','Chauffeurs']).flat().map(w=>`<span>${w}</span>`).join('');
+const trip=[ // img '' shows a gold word until a photo is added
+ {h:'The car',p:'Supercars and exotic rentals. Source from owners, price the day, vet the renter.',m:'Bonus: Luxury Car Rental Blueprint',img:'img/lambo-69.jpg',pos:'50% 100%'},
+ {h:'The chauffeur',p:'Sprinter and chauffeur service for airport pickups, events and nights out.',m:'Members only module',img:'img/maybach-tux.jpg',pos:'50% 35%'},
+ {h:'The jet',p:'Charter partners and the tarmac pickup, packaged so one client books you for the whole trip.',m:'Module 2: The Art of Networking',img:'img/jet.jpg',w:'Jet'},
+ {h:'The villa',p:'Partner with luxury hosts and plan the stay around the client.',m:'Members only module',img:'img/villa.jpg',w:'Villa',pos:'50% 60%'},
+ {h:'The yacht',p:'Sign owners, set commission splits and protect every deal with agreements.',m:'Members only module',img:'img/yacht.jpg',w:'Yacht',pos:'50% 35%'},
+ {h:'The night',p:'Tables, dinners and staffing on booking day, handled like a pro.',m:'Members only module',img:'img/maybach-dusk.jpg',w:'Night',pos:'40% 60%'}];
+$('track').innerHTML=trip.map(c=>`<article class="card ${c.img?'':'word'}">${c.img?`<img src="${esc(c.img)}" alt="${esc(c.h)}" loading="lazy"${c.pos?` style="object-position:${esc(c.pos)}"`:''}>`:`<div class="big">${esc(c.w)}</div>`}<div class="t"><h3>${esc(c.h)}</h3><p>${esc(c.p)}</p><small>${esc(c.m)}</small></div></article>`).join('');
+const mods=[['Module 1','Intro to Luxury Concierge'],['Module 2','The Art of Networking'],['Module 3','Content Strategy'],['Module 4','Know Your Numbers'],
+ ['Module 5',''],['Module 6',''],['Module 7',''],['Module 8',''],
+ ['Module 9',''],['Module 10',''],['Module 11',''],['Module 12','',1],['Bonus','Luxury Car Rental Blueprint',1]];
+const LOCKED=[5,6,7,8,9,10,11,12];$('mods').innerHTML=mods.map(m=>{const n=+m[0].replace('Module ',''),lk=LOCKED.includes(n),f=m[0]==='Bonus'?'mb':'m'+n;return lk?`<figure class="cv lk"><div class="lkimg"><img src="img/covers/lk-${f}.jpg" alt="${esc(m[0])}, locked" loading="lazy"><div class="lock" aria-hidden="true"><svg viewBox="0 0 24 24" width="30" height="30"><path d="M7 10V7a5 5 0 0 1 10 0v3" fill="none" stroke="#422F00" stroke-width="2.4" stroke-linecap="round"/><rect x="4.5" y="10" width="15" height="11" rx="2.5" fill="#422F00"/><circle cx="12" cy="15.5" r="1.6" fill="#F0CB71"/></svg></div></div><figcaption><small>${esc(m[0])}</small><span>Locked. Unlocks when you join</span></figcaption></figure>`:`<figure class="cv${m[2]?' hi':''}"><img src="img/covers/${f}.jpg" alt="${esc(m[0])}: ${esc(m[1])} cover" loading="lazy"><figcaption><small>${esc(m[0])}</small><span>${esc(m[1])}</span></figcaption></figure>`}).join('');
+const inc=[['Step by step lessons','Every module, built to go through on your phone'],['3 contract templates','Client booking, asset owner broker, referral split'],
+ ['Pricing and commission calculator','Owner rate, markup, deposit, your profit'],['Deal and profit tracker','Every booking in one sheet'],
+ ['12 module workbooks','Checklists and worksheets for each module'],['The PLUG community','Learn alongside other members on Skool']];
+$('inc').innerHTML=inc.map(i=>`<li><i></i><b>${esc(i[0])}</b><span class="small">${esc(i[1])}</span></li>`).join('');
+const faqs=[['Do I need to own cars, yachts or villas?',"No. You work as the middleman. You book assets other people own and earn a markup or commission."],
+ ['How long until I get my first booking?','It depends on your market and effort. Results are not guaranteed. See the earnings disclaimer below.'],
+ ['Is this a one time payment?','The blueprint is a one time payment of $497. The PLUG app is required on top of that, at $47 a month, and covers the CRM, the tools and the broker chat.'],
+ ["What's the refund policy?",'All sales are final. Because you get instant access to every lesson and download, there are no refunds.'],
+ ['Where is this business allowed?','Rules on brokering rentals, especially vehicles and charters, vary by state and country. Check your local licensing and insurance rules before you take deposits.']];
+if($('faqs'))$('faqs').innerHTML=faqs.map(f=>`<details><summary>${esc(f[0])}</summary><p>${esc(f[1])}</p></details>`).join('');
+// Real testimonials only, with the person's permission. Each one: {name, role, quote, img or video}
+const testimonials=[
+ // {name:'First Last',role:'Client, Miami',quote:'What they said.',img:'img/t-name.jpg'},
+ // {name:'First Last',role:'PLUG member',quote:'What they said.',video:'img/t-name.mp4',img:'img/t-name-poster.jpg'},
+];
+if(testimonials.length){$('tst').innerHTML=testimonials.map(t=>`<article><div class="media">${t.video?`<video src="${esc(t.video)}" poster="${esc(t.img||'')}" playsinline controls preload="none"></video>`:`<img src="${esc(t.img)}" alt="${esc(t.name)}" loading="lazy">`}</div><div class="q"><p>"${esc(t.quote)}"</p><b>${esc(t.name)}</b><small>${esc(t.role)}</small></div></article>`).join('');$('testimonials').hidden=false;}
+$('yr').textContent=new Date().getFullYear();
+if('IntersectionObserver' in window){const g=$('gal');new IntersectionObserver((es,o)=>es.forEach(e=>{if(e.isIntersecting){g.classList.add('in');o.disconnect()}}),{threshold:.2}).observe(g);const g2=$('gal2');new IntersectionObserver((es,o)=>es.forEach(e=>{if(e.isIntersecting){g2.classList.add('in');o.disconnect()}}),{threshold:.2}).observe(g2)}else{$('gal').classList.add('in');$('gal2').classList.add('in')}
+document.querySelectorAll('[data-src]').forEach(e=>e.style.backgroundImage=`url("${e.dataset.src}")`);
+
+// ---------- ads: keep UTMs on the Skool link, fire Pixel events if installed ----------
+const q=location.search;
+document.querySelectorAll('a.cta').forEach(a=>{
+  if(q)a.href=a.href.split('?')[0]+q;
+  a.addEventListener('click',()=>{try{window.fbq&&fbq('track','InitiateCheckout',{content_name:a.textContent.trim()})}catch(e){}});
+});
+try{window.fbq&&fbq('track','ViewContent')}catch(e){}
+
+// ---------- scroll motion ----------
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const hero=$('hero'),heroPh=$('heroPh'),dark=$('heroDark'),hcopy=$('hcopy'),sweep=$('sweep');
+const tripEl=$('trip'),track=$('track'),prog=$('prog'),breakPh=$('breakPh'),hdr=$('hdr'),stk=$('stk');
+const clamp=(v,a=0,b=1)=>Math.min(b,Math.max(a,v));
+function sizeTrip(){ // the trip section is as tall as the sideways distance, so the slide matches the scroll
+  const dist=Math.max(0,track.scrollWidth-innerWidth);
+  if(reduce){tripEl.querySelector('.pin').style.position='static';tripEl.querySelector('.pin').style.height='auto';track.style.overflowX='auto';return}
+  tripEl.style.height=(innerHeight+dist)+'px';
+}
+let ticking=false;
+function frame(){
+  ticking=false;const y=scrollY,vh=innerHeight;
+  hdr.classList.toggle('solid',y>vh*.6);
+  stk.classList.toggle('on',y>vh*1.4&&y<document.body.scrollHeight-vh*1.6);
+  if(reduce)return;
+  const hp=clamp(y/Math.max(1,hero.offsetHeight-vh));       // hero: camera push and drift
+  heroPh.style.transform=`translate3d(${-hp*4}%,${-hp*3}%,0) scale(${1.22-hp*.2})`;
+  sweep.style.transform=`translateX(${-100+hp*200}%)`;
+  dark.style.opacity=clamp((hp-.7)/.3)*.85;
+  hcopy.style.transform=`translateY(${-hp*60}px)`;
+  const dist=tripEl.offsetHeight-vh,tp=clamp((y-tripEl.offsetTop)/Math.max(1,dist));
+  track.style.transform=`translate3d(${-tp*Math.max(0,track.scrollWidth-innerWidth)}px,0,0)`;
+  prog.style.width=(tp*100)+'%';
+  const br=breakPh.parentElement.getBoundingClientRect();
+  breakPh.style.transform=`translate3d(0,${(br.top/vh)*-12}%,0) scale(1.05)`;
+}
+const req=()=>{if(!ticking){ticking=true;requestAnimationFrame(frame)}};
+addEventListener('scroll',req,{passive:true});
+addEventListener('resize',()=>{sizeTrip();req()});
+sizeTrip();frame();
+}
+</script>
+<script>
+{const vw=document.getElementById('vsl'),vv=document.getElementById('vslVideo');
+document.getElementById('vslPlay').addEventListener('click',()=>{vv.controls=true;vv.play();});
+vv.addEventListener('play',()=>vw.classList.add('playing'));
+}
+</script>
+</body>
+</html>
